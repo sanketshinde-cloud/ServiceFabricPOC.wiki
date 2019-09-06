@@ -25,5 +25,6 @@
 3. Create EmployeeMicroservice similar to the DepartmentMicroservice ( Create different DB for EmployeeMicroservice )
 4. Create Service Fabric Cluster on Azure
 5. Publish local service fabric cluster to Service Fabric cluster on Azure
+6. Database creation for employee microservice in Azure with required schema
 
 
