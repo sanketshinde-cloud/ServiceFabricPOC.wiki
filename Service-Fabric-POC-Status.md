@@ -21,6 +21,8 @@
 
 ## UI Tasks 
 1. Configure AD authentication
+2. Azure Redis cache Implementation.
+3. Azure Storage Implementation.
 
 ## API Tasks 
 
