@@ -16,14 +16,14 @@
 7. Domain Driven Architecture Implementation for GetDepartmentById, CreateDepartment, UpdateDepartment, DeleteDepartment. 
 8. Create EmployeeMicroservice similar to the DepartmentMicroservice ( Create different DB for EmployeeMicroservice )
 9. Database creation for employee microservice in Azure with required schema
-
+10. Configure Key Vault and add connection string as secret inside it. Add C# code for using the same.
 # **Pending Tasks**
 
 ## UI Tasks 
 1. Configure AD authentication
 
 ## API Tasks 
-1. Configure Key Vault and add connection string as secret inside it. Add C# code for using the same.
+
 2. Create Service Fabric Cluster on Azure
 3. Publish local service fabric cluster to Service Fabric cluster on Azure
 
